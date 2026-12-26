@@ -1,30 +1,13 @@
 # Polycast
 
-Радио из твоих аудиофайлов в строке меню Mac. Каждая папка звучит как отдельная станция. Переключись на другую и вернись через десять минут — эфир уйдёт на десять минут вперёд.
+Turn audio folders into radio stations in your Mac’s menu bar.
 
-## [Скачать Polycast для Mac · ZIP, 3 МБ](https://github.com/deusmarsh/Polycast/releases/download/v1.0.0/Polycast-1.0.0-macOS.zip)
+**[Download Polycast for Mac · 3 MB](https://github.com/deusmarsh/Polycast/releases/download/v1.0.0/Polycast-1.0.0-macOS.zip)** · macOS 13+
 
-Для macOS 13 и новее · Apple Silicon и Intel · Работает без интернета
+![Polycast off and on](Polycast.png)
 
-![Панель Polycast до и после включения Night Air](Polycast.png)
+1. Unzip and drag Polycast to **Applications**.
+2. Open Polycast. If macOS can’t verify the developer and you trust this download, go to **System Settings → Privacy & Security → Open Anyway**.
+3. Click the waveform in the menu bar, then **RX ON** to hear Night Air.
 
-## Как запустить
-
-1. Нажми **Скачать Polycast для Mac** выше. В «Загрузках» дважды нажми на ZIP, если браузер ещё не распаковал его.
-2. Перетащи **Polycast** в папку **Программы** и открой его оттуда.
-3. Найди значок звуковой волны в верхней строке экрана, рядом с часами. У Polycast нет отдельного окна. Нажми на значок и выбери **RX ON**.
-4. Услышишь ветер — это встроенная станция **Night Air**. Громкость меняется клавишами Mac. **RX OFF** выключает звук.
-
-### Если Mac не может проверить разработчика
-
-У этой версии нет подписи Apple Developer ID. Если скачал приложение по ссылке выше и доверяешь ему, закрой предупреждение и открой **Системные настройки → Конфиденциальность и безопасность**. Прокрути вниз до сообщения о Polycast, нажми **«Всё равно открыть»** и подтверди запуск. Кнопка появляется после попытки открыть приложение. [Инструкция Apple](https://support.apple.com/ru-ru/102445)
-
-Если macOS сообщает о вредоносном ПО или повреждении файла, остановись и не запускай приложение.
-
-## Как слушать свои записи
-
-Создай папку **Радио**, а внутри — папки **Лес** и **Город**. Положи в каждую по несколько аудиофайлов, например MP3 или WAV.
-
-В меню Polycast открой **Settings → Choose Library Folder…** и выбери всю папку **Радио**. Теперь в меню есть две станции. Выбери одну и нажми **RX ON**. Внутри каждой станции записи идут по алфавиту и повторяются по кругу.
-
-Чтобы вернуть **Night Air**, удерживай клавишу **Option ⌥** и выбери **Settings → Use Built-in Example**.
+**Your stations** · Choose **Settings → Choose Library Folder…**. Each subfolder with audio becomes a station.
