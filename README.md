@@ -1,13 +1,12 @@
 # Polycast
 
-Turn audio folders into radio stations in your Mac’s menu bar.
+Turn audio folders into radio stations in your Mac’s menu bar. Listen together on the same local network or save a station for later.
 
-**[Download Polycast for Mac · 3 MB](https://github.com/hannadev1024/Polycast/releases/download/v1.1.0/Polycast-1.1.0-macOS.zip)** · macOS 13+
+**[Download Polycast 1.2.0 for Mac](https://github.com/hannadev1024/Polycast/releases/download/v1.2.0/Polycast-1.2.0-macOS.zip)** · Apple silicon and Intel · macOS 13+
 
-![Polycast off and on](Polycast.png)
+1. Unzip and drag Polycast to **Applications**. If macOS can’t verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
+2. Choose **Stay Offline** for local playback or **Scan & Share** on a trusted network. Allow local network access if prompted.
+3. Open **Settings → Open Music Folder**. Add one folder per station inside `~/Music/Polycast`. This release includes no recordings. Hold **Option** in Settings to choose a different library.
+4. Click the waveform, select a station under **LIBRARY** and press **RX ON**. For a nearby broadcast, select it under **ON AIR**. Use **Settings → Downloads** to keep an offline copy.
 
-1. Unzip and drag Polycast to **Applications**.
-2. Open Polycast. If macOS can’t verify the developer and you trust this download, go to **System Settings → Privacy & Security → Open Anyway**.
-3. Click the waveform in the menu bar, then **RX ON** to hear Night Air.
-
-**Your stations** · Open **Settings → Open Music Folder** and add one folder per station inside `~/Music/Polycast`. Night Air stays available alongside your stations. Hold **Option** in Settings to choose a different library.
+**Sharing** · While **Settings → Scan for Stations** is on, anyone on the local network can listen to and download all audio in your library, including later additions. Transfers are unencrypted. **RX OFF** stops playback only. Turn off **Scan for Stations** to stop sharing and discovery.
